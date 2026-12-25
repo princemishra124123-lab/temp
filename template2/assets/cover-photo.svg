@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="warmLantern" cx="50%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#fff3be"/>
+      <stop offset="44%" stop-color="#f8a962"/>
+      <stop offset="100%" stop-color="#3c2f3f"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#warmLantern)"/>
+
+  <!-- Dreamy glowing golden bokeh orbs -->
+  <circle cx="72" cy="96" r="28" fill="#ffe188" opacity="0.58"/>
+  <circle cx="256" cy="112" r="34" fill="#ffc46b" opacity="0.5"/>
+  <circle cx="94" cy="196" r="20" fill="#fff0b8" opacity="0.45"/>
+  <circle cx="238" cy="214" r="24" fill="#ffb860" opacity="0.45"/>
+
+  <!-- Twinkling little stars -->
+  <path d="M58 64 L61 54 L64 64 L74 67 L64 70 L61 80 L58 70 L48 67 Z" fill="#fff9d6"/>
+  <path d="M254 64 L256 56 L258 64 L266 66 L258 68 L256 76 L254 68 L246 66 Z" fill="#fff9d6"/>
+  <circle cx="160" cy="48" r="3" fill="#fff9d6"/>
+
+  <!-- Caramel mochi bear (left) hugging into frame -->
+  <g transform="translate(114 212) rotate(-6)">
+    <g transform="translate(-40 -31) rotate(-22)">
+      <circle cx="0" cy="0" r="14" fill="#d9a57c" stroke="#533226" stroke-width="3.6"/>
+      <circle cx="1" cy="1.5" r="7.5" fill="#7a4c32"/>
+    </g>
+    <g transform="translate(40 -31) rotate(22)">
+      <circle cx="0" cy="0" r="14" fill="#d9a57c" stroke="#533226" stroke-width="3.6"/>
+      <circle cx="-1" cy="1.5" r="7.5" fill="#7a4c32"/>
+    </g>
+    <path d="M-48 80 C-54 34 -34 22 0 22 C34 22 54 34 48 80 Z" fill="#d9a57c" stroke="#533226" stroke-width="3.8"/>
+    <path d="M0 -42 C34 -42 49 -20 52 8 C54 27 36 41 0 41 C-36 41 -54 27 -52 8 C-49 -20 -34 -42 0 -42 Z"
+          fill="#d9a57c" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+    <ellipse cx="-33" cy="10" rx="12" ry="8.5" fill="#ecc486" opacity="0.82"/>
+    <ellipse cx="33" cy="10" rx="12" ry="8.5" fill="#ecc486" opacity="0.82"/>
+    <!-- Happy closed cozy smile eyes -->
+    <path d="M-26 -4 Q-19 -12 -12 -4" stroke="#533226" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M12 -4 Q19 -12 26 -4" stroke="#533226" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M-2.5 5 C-3 12 -1.5 17 0.5 16 C2.5 15 3.5 10 2.5 5 Z" fill="#ea9ca0" stroke="#533226" stroke-width="2.2"/>
+    <path d="M-5 3 Q-2.5 6 0 4 Q2.5 6 5 3" stroke="#533226" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <!-- Cozy yellow scarf -->
+    <path d="M-34 32 Q0 46 34 32" stroke="#ffd86e" stroke-width="11" stroke-linecap="round"/>
+    <path d="M-34 32 Q0 46 34 32" stroke="#533226" stroke-width="2" opacity="0.3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pale-blue mochi panda (right) cheek-to-cheek -->
+  <g transform="translate(208 218) rotate(6)">
+    <circle cx="-41" cy="-31" r="13.5" fill="#633c26" stroke="#533226" stroke-width="3.4"/>
+    <circle cx="41" cy="-31" r="13.5" fill="#633c26" stroke="#533226" stroke-width="3.4"/>
+    <path d="M-46 76 C-52 30 -32 18 0 18 C32 18 52 30 46 76 Z" fill="#e2eaf5" stroke="#533226" stroke-width="3.8"/>
+    <path d="M0 -42 C34 -42 49 -20 52 8 C54 27 36 41 0 41 C-36 41 -54 27 -52 8 C-49 -20 -34 -42 0 -42 Z"
+          fill="#e2eaf5" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+    <ellipse cx="-33" cy="10" rx="12" ry="8.5" fill="#ecc0c9" opacity="0.86"/>
+    <ellipse cx="33" cy="10" rx="12" ry="8.5" fill="#ecc0c9" opacity="0.86"/>
+    <circle cx="-18" cy="-4" r="3.8" fill="#533226"/>
+    <circle cx="18" cy="-4" r="3.8" fill="#533226"/>
+    <path d="M-2.5 5 C-3 12 -1.5 17 0.5 16 C2.5 15 3.5 10 2.5 5 Z" fill="#ea9ca0" stroke="#533226" stroke-width="2.2"/>
+    <path d="M-5 3 Q-2.5 6 0 4 Q2.5 6 5 3" stroke="#533226" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <!-- Cute coral ribbon collar -->
+    <path d="M-32 30 Q0 44 32 30" stroke="#f07262" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating cute heart right above them -->
+  <path d="M162 142 C142 126 140 106 152 104 C157 103 162 108 162 108 C162 108 167 103 172 104 C184 106 182 126 162 142 Z"
+        fill="#ff8aa2" stroke="#533226" stroke-width="3" stroke-linejoin="round"/>
+</svg>

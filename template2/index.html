@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Special Gift For You ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Fredoka:wght@500;600;700&family=Great+Vibes&family=Nunito:wght@600;700;800&family=Pinyon+Script&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Confetti & Sparkle FX Canvas -->
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+
+  <!-- Minimal Floating Controls -->
+  <button type="button" class="sound-pill" id="muteBtn" aria-label="Toggle sound">
+    <span id="muteIcon">♪</span>
+    <span id="muteText">Sound On</span>
+  </button>
+
+  <nav class="progress-dots" id="progressDots" aria-label="Gift pages">
+    <button type="button" class="p-dot" data-go="cover" title="Cover"></button>
+    <button type="button" class="p-dot" data-go="accept" title="Accept Gift"></button>
+    <button type="button" class="p-dot" data-go="gifts" title="Gifts"></button>
+    <button type="button" class="p-dot" data-go="memories" title="Memories"></button>
+    <button type="button" class="p-dot" data-go="song" title="Our Song"></button>
+    <button type="button" class="p-dot" data-go="letter" title="Letter"></button>
+    <button type="button" class="p-dot" data-go="note" title="Note"></button>
+    <button type="button" class="p-dot" data-go="finale" title="Finale"></button>
+  </nav>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Memory preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <div class="lightbox-card">
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ==================== SCREEN 0: COVER / HERO ==================== -->
+  <section class="screen screen-cover is-active" id="screen-cover" data-screen="cover">
+    <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+
+    <div class="cover-layout">
+      <!-- Hanging Wreath Photo Frame -->
+      <div class="wreath-wrap">
+        <div class="wreath-photo-circle">
+          <img src="assets/cover-photo.svg" alt="Friend portrait" id="coverPhotoImg" />
+        </div>
+        <img src="assets/wreath-bow.svg" alt="" class="wreath-frame-img" aria-hidden="true" />
+      </div>
+
+      <!-- Flowing Calligraphy Title -->
+      <div class="cover-title-col">
+        <span class="cover-sparkle sp-a" aria-hidden="true">✦</span>
+        <span class="cover-sparkle sp-b" aria-hidden="true">✦</span>
+        <h1 class="cover-script">
+          <span class="script-top" id="coverLine1">Happy</span>
+          <span class="script-bottom" id="coverLine2">Birthday</span>
+        </h1>
+      </div>
+    </div>
+
+    <!-- Bottom-right peeking buddies CTA -->
+    <button type="button" class="cover-cta" id="coverStartBtn" aria-label="Open gift">
+      <span class="cta-label-group">
+        <span class="cta-text" id="coverCtaText">click this</span>
+        <svg class="cta-arrow" viewBox="0 0 70 46" fill="none" aria-hidden="true">
+          <path d="M4 6 Q18 36 60 34" stroke="#fff7f0" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M50 26 L62 34 L50 42" stroke="#fff7f0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <img src="assets/duo-peek.svg" alt="Cute peeking buddies" class="cover-duo" />
+    </button>
+  </section>
+
+  <!-- ==================== SCREEN 1: PLS ACCEPT THE GIFT ==================== -->
+  <section class="screen screen-confetti" id="screen-accept" data-screen="accept">
+    <div class="confetti-bg" aria-hidden="true"></div>
+    <div class="center-stack">
+      <h2 class="red-display" id="acceptHeading">PLS ACCEPT THE GIFT</h2>
+      <img src="assets/duo-gift.svg" alt="Cute bear and panda in a gift box" class="accept-art bob-gentle" />
+      <div class="yn-row">
+        <button type="button" class="pill-red" id="yesGiftBtn">YES</button>
+        <button type="button" class="pill-red" id="noGiftBtn">NO</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SCREEN 2: HOW DARE YOU! (GAG) ==================== -->
+  <section class="screen screen-confetti" id="screen-no-gag" data-screen="no-gag">
+    <div class="confetti-bg" aria-hidden="true"></div>
+    <div class="center-stack">
+      <h2 class="red-display gag-shake" id="gagHeading">HOW DARE YOU!</h2>
+      <img src="assets/duo-bonk.svg" alt="Cheeky panda playfully bonking bear" class="gag-art" />
+      <button type="button" class="pill-red pill-wide" id="tryAgainBtn">TRY AGAIN</button>
+    </div>
+  </section>
+
+  <!-- ==================== SCREEN 3: 3-GIFT HUB ==================== -->
+  <section class="screen screen-confetti" id="screen-gifts" data-screen="gifts">
+    <div class="confetti-bg" aria-hidden="true"></div>
+    <div class="gifts-stage">
+      <!-- Arched Curved Heading -->
+      <svg class="arched-title-svg" viewBox="0 0 820 135" aria-label="Each gift has something for you">
+        <defs>
+          <path id="giftArchPath" d="M 55 112 Q 410 12 765 112" />
+        </defs>
+        <text class="arched-text">
+          <textPath href="#giftArchPath" startOffset="50%" text-anchor="middle" id="hubArchedText">
+            Each gift has something for you..
+          </textPath>
+        </text>
+      </svg>
+
+      <!-- 3 Glossy Pink Gift Boxes -->
+      <div class="gift-boxes-row" id="giftBoxesRow"></div>
+
+      <p class="gifts-footer-label" id="hubFooterText">CLICK ON THE GIFTS</p>
+    </div>
+
+    <button type="button" class="edge-arrow arrow-left" data-go="accept" aria-label="Back">‹</button>
+    <button type="button" class="edge-arrow arrow-right" data-go="memories" aria-label="Next">›</button>
+  </section>
+
+  <!-- ==================== SCREEN 4: MEMORIES 4-PHOTO GRID ==================== -->
+  <section class="screen screen-stripes" id="screen-memories" data-screen="memories">
+    <div class="stars-layer" id="memStars" aria-hidden="true"></div>
+
+    <div class="memories-stage">
+      <div class="ribbon-frame-wrap">
+        <!-- Hand-drawn coral bow on top of the collage -->
+        <svg class="collage-bow" viewBox="0 0 220 90" fill="none" aria-hidden="true">
+          <path d="M110 44 C78 6 42 18 54 44 C64 62 94 54 110 46 Z" fill="#fffaf7" fill-opacity="0.25" stroke="#e43e2b" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M110 44 C142 6 178 18 166 44 C156 62 126 54 110 46 Z" fill="#fffaf7" fill-opacity="0.25" stroke="#e43e2b" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M104 50 C88 76 76 112 52 132" stroke="#e43e2b" stroke-width="5" stroke-linecap="round"/>
+          <path d="M116 50 C134 78 140 108 162 128" stroke="#e43e2b" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="110" cy="46" r="9" fill="#e43e2b"/>
+        </svg>
+
+        <div class="polaroid-grid" id="polaroidGrid"></div>
+      </div>
+      <p class="memories-script-tag" id="memAccentText">Memories</p>
+    </div>
+
+    <img src="assets/duo-peek.svg" alt="" class="corner-duo-left" aria-hidden="true" />
+    <button type="button" class="edge-arrow arrow-left" data-go="gifts" aria-label="Back to gifts">‹</button>
+    <button type="button" class="edge-arrow arrow-right" data-go="song" aria-label="Next">›</button>
+  </section>
+
+  <!-- ==================== SCREEN 5: SONG PLAYER + VINYL ==================== -->
+  <section class="screen screen-stripes" id="screen-song" data-screen="song">
+    <div class="song-grid">
+      <!-- Retro White Player Card with Overlapping Vinyl -->
+      <div class="vinyl-player-card">
+        <div class="player-screen-box">
+          <img src="assets/photo-1.svg" alt="Song cover" class="player-cover" id="songCoverImg" />
+          <div class="player-overlay-info">
+            <span class="player-song-title" id="songTitleText">Happy Birthday Music Box</span>
+            <span class="player-song-artist" id="songArtistText">Made just for Bestie</span>
+          </div>
+          <div class="player-mini-progress">
+            <input type="range" id="songSeek" min="0" max="100" value="0" aria-label="Song progress" />
+            <div class="song-time-row">
+              <span id="songCurTime">0:00</span>
+              <span id="songTotTime">0:36</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Overlapping Spinning Vinyl Record -->
+        <button type="button" class="card-vinyl-wrap" id="vinylToggleBtn" aria-label="Play or pause vinyl">
+          <div class="card-vinyl-disc" id="vinylDisc">
+            <span class="card-vinyl-grooves"></span>
+            <span class="card-vinyl-label">
+              <span class="card-vinyl-hole"></span>
+            </span>
+          </div>
+          <span class="card-vinyl-arm" id="vinylArm" aria-hidden="true"></span>
+        </button>
+
+        <!-- Transport Controls -->
+        <div class="player-transport">
+          <button type="button" class="t-btn" id="prevSongBtn" aria-label="Previous song">⏮</button>
+          <button type="button" class="t-btn t-play" id="playSongBtn" aria-label="Play or pause">▶</button>
+          <button type="button" class="t-btn" id="nextSongBtn" aria-label="Next song">⏭</button>
+        </div>
+
+        <a href="#" target="_blank" rel="noopener noreferrer" class="yt-link hidden" id="songYtLink">
+          Watch / Listen on YouTube ↗
+        </a>
+        <div class="song-switcher" id="songSwitcher"></div>
+      </div>
+
+      <!-- Right Side Tall Festive Tree Illustration -->
+      <div class="song-tree-col">
+        <img src="assets/cake-tower.svg" alt="Festive decorated celebration tree" class="song-tree-img" />
+      </div>
+    </div>
+
+    <img src="assets/duo-peek.svg" alt="" class="corner-duo-right" aria-hidden="true" />
+    <button type="button" class="edge-arrow arrow-left" data-go="memories" aria-label="Back">‹</button>
+    <button type="button" class="edge-arrow arrow-right" data-go="letter" aria-label="Next">›</button>
+  </section>
+
+  <!-- ==================== SCREEN 6a: OPEN ENVELOPE LETTER ==================== -->
+  <section class="screen screen-lace" id="screen-letter" data-screen="letter">
+    <div class="lace-border" aria-hidden="true">
+      <div class="lace-scallop"></div>
+      <div class="lace-gingham"></div>
+    </div>
+
+    <div class="envelope-stage">
+      <div class="open-envelope">
+        <div class="env-letter-sheet" id="envLetterSheet">
+          <div id="envLetterBody"></div>
+          <p class="env-signoff" id="envSignOff">With love,</p>
+          <button type="button" class="env-signature" id="envSigBtn">Your Friend ♡</button>
+        </div>
+        <div class="env-flap-left" aria-hidden="true"></div>
+        <div class="env-flap-right" aria-hidden="true"></div>
+        <div class="env-flap-bottom" aria-hidden="true"></div>
+        <button type="button" class="env-heart-seal" id="envSealBtn" aria-label="Tap heart seal">
+          <svg viewBox="0 0 80 72" fill="none">
+            <path d="M40 66 C8 44 6 16 24 10 C33 7 40 16 40 16 C40 16 47 7 56 10 C74 16 72 44 40 66 Z" fill="#e63e2d" stroke="#b62a1d" stroke-width="2.5"/>
+            <ellipse cx="24" cy="24" rx="5" ry="9" fill="#ff9d91" opacity="0.55" transform="rotate(-22 24 24)"/>
+          </svg>
+        </button>
+        <span class="env-deco-heart" aria-hidden="true">♥</span>
+        <span class="env-deco-star" aria-hidden="true">★</span>
+      </div>
+    </div>
+
+    <img src="assets/duo-letter.svg" alt="Cute buddies hugging a snowman" class="letter-trio-img" id="letterTrioBtn" />
+    <button type="button" class="edge-arrow arrow-left" data-go="song" aria-label="Back">‹</button>
+    <button type="button" class="edge-arrow arrow-right" data-go="note" aria-label="Next">›</button>
+  </section>
+
+  <!-- ==================== SCREEN 6b: STATIONERY NOTE CARD ==================== -->
+  <section class="screen screen-lace" id="screen-note" data-screen="note">
+    <div class="lace-border" aria-hidden="true">
+      <div class="lace-scallop"></div>
+      <div class="lace-gingham"></div>
+    </div>
+
+    <div class="note-stage">
+      <span class="note-star ns-1" aria-hidden="true">★</span>
+      <span class="note-star ns-2" aria-hidden="true">★</span>
+      <span class="note-star ns-3" aria-hidden="true">★</span>
+
+      <article class="stationery-card">
+        <img src="assets/bow-peeker.svg" alt="" class="stationery-bow-peeker" aria-hidden="true" />
+        <h2 class="stationery-title" id="noteTitle">Happy Birthday</h2>
+        <p class="stationery-salutation" id="noteSalutation">Dear Bestie,</p>
+        <div class="stationery-body" id="noteBody"></div>
+        <p class="stationery-footer" id="noteFooter"></p>
+      </article>
+    </div>
+
+    <button type="button" class="edge-arrow arrow-left" data-go="letter" aria-label="Back">‹</button>
+    <button type="button" class="edge-arrow arrow-right" data-go="finale" aria-label="Next">›</button>
+  </section>
+
+  <!-- ==================== SCREEN 7: KNIT PATTERN FINALE ==================== -->
+  <section class="screen screen-knit" id="screen-finale" data-screen="finale">
+    <div class="knit-sparkle-layer" aria-hidden="true"></div>
+    <div class="finale-center">
+      <h2 class="finale-script" id="finaleScript">happiest ever</h2>
+      <p class="finale-sub" id="finaleSub"></p>
+      <div class="finale-actions">
+        <button type="button" class="pill-cream" id="celebrateAgainBtn">Shower Confetti ✨</button>
+        <button type="button" class="pill-cream" id="replayAllBtn">Replay Gift ↺</button>
+      </div>
+    </div>
+
+    <button type="button" class="edge-arrow arrow-left" data-go="note" aria-label="Back">‹</button>
+  </section>
+
+  <audio id="realAudio" preload="metadata"></audio>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

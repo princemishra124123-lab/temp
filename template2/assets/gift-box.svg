@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 285" fill="none">
+  <defs>
+    <linearGradient id="boxL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffc1d2"/>
+      <stop offset="100%" stop-color="#f289a4"/>
+    </linearGradient>
+    <linearGradient id="boxR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59cb4"/>
+      <stop offset="100%" stop-color="#dd6f8c"/>
+    </linearGradient>
+    <linearGradient id="boxT" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe1ea"/>
+      <stop offset="100%" stop-color="#fba8be"/>
+    </linearGradient>
+    <linearGradient id="ribL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8075"/>
+      <stop offset="100%" stop-color="#e15046"/>
+    </linearGradient>
+    <linearGradient id="ribR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ee6158"/>
+      <stop offset="100%" stop-color="#cb3d34"/>
+    </linearGradient>
+    <linearGradient id="bowPink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe8ef"/>
+      <stop offset="50%" stop-color="#ffacc2"/>
+      <stop offset="100%" stop-color="#e77391"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft cozy floor shadow -->
+  <ellipse cx="140" cy="248" rx="92" ry="20" fill="#c98494" opacity="0.24"/>
+
+  <!-- Cute floating sparkle accents -->
+  <path d="M40 82 L44 72 L48 82 L58 86 L48 90 L44 100 L40 90 L30 86 Z" fill="#ffd96e" stroke="#533226" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M236 68 L239 60 L242 68 L250 71 L242 74 L239 82 L236 74 L228 71 Z" fill="#ff9fb8" stroke="#533226" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="248" cy="112" r="4" fill="#9cd8d1"/>
+  <circle cx="34" cy="134" r="3.5" fill="#ffd96e"/>
+
+  <!-- Box body -->
+  <path d="M48 124 L140 164 L140 248 L52 210 C49 208 48 205 48 202 Z"
+        fill="url(#boxL)" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+  <path d="M232 124 L140 164 L140 248 L228 210 C231 208 232 205 232 202 Z"
+        fill="url(#boxR)" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+
+  <!-- Vertical coral ribbons -->
+  <path d="M82 139 L106 149 L106 233 L82 223 Z" fill="url(#ribL)" stroke="#533226" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M174 149 L198 139 L198 223 L174 233 Z" fill="url(#ribR)" stroke="#533226" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Subtle polka shimmer on pink faces -->
+  <g fill="#fff5f8" opacity="0.45">
+    <circle cx="66" cy="166" r="4"/><circle cx="122" cy="198" r="3.5"/><circle cx="66" cy="198" r="3"/>
+    <circle cx="216" cy="168" r="4"/><circle cx="158" cy="202" r="3.5"/><circle cx="216" cy="200" r="3"/>
+  </g>
+
+  <!-- Shadow strip right beneath lid overhang -->
+  <path d="M48 124 L140 164 L232 124 L232 138 L140 178 L48 138 Z" fill="#9c3c55" opacity="0.22"/>
+
+  <!-- Overhanging rounded box lid -->
+  <g class="gift-lid">
+    <path d="M38 100 L140 58 L242 100 L140 144 Z" fill="url(#boxT)" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M38 100 L140 144 L140 168 L41 126 C39 125 38 123 38 121 Z" fill="#f9a3b9" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M242 100 L140 144 L140 168 L239 126 C241 125 242 123 242 121 Z" fill="#e5809a" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+
+    <!-- Lid cross ribbons -->
+    <path d="M76 84 L178 127 L202 117 L100 74 Z" fill="url(#ribL)" stroke="#533226" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M204 84 L102 127 L78 117 L180 74 Z" fill="url(#ribR)" stroke="#533226" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M78 117 L102 127 L102 152 L78 142 Z" fill="#df4f46" stroke="#533226" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M178 127 L202 117 L202 142 L178 152 Z" fill="#cb3d34" stroke="#533226" stroke-width="2.8" stroke-linejoin="round"/>
+
+    <!-- Gloss highlight on lid corner -->
+    <ellipse cx="140" cy="70" rx="22" ry="6" fill="#fff" opacity="0.45"/>
+
+    <!-- Plush 3D satin bow with chunky mochi outline -->
+    <!-- Draped front tails -->
+    <path d="M132 92 C98 106 72 118 62 126 L78 136 C92 126 116 112 138 98 Z"
+          fill="#ff9fb9" stroke="#533226" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M148 92 C182 106 208 118 218 126 L202 136 C188 126 164 112 142 98 Z"
+          fill="#f284a0" stroke="#533226" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Left puffy loop -->
+    <path d="M138 86 C100 32 50 48 64 84 C74 110 112 102 138 92 Z"
+          fill="url(#bowPink)" stroke="#533226" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M126 84 C102 60 76 68 82 82 C88 92 106 88 126 87 Z" fill="#d95f7c" opacity="0.42"/>
+    <ellipse cx="86" cy="64" rx="10" ry="4.5" transform="rotate(-18 86 64)" fill="#fff" opacity="0.55"/>
+    <!-- Right puffy loop -->
+    <path d="M142 86 C180 32 230 48 216 84 C206 110 168 102 142 92 Z"
+          fill="url(#bowPink)" stroke="#533226" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M154 84 C178 60 204 68 198 82 C192 92 174 88 154 87 Z" fill="#d95f7c" opacity="0.42"/>
+    <ellipse cx="194" cy="64" rx="10" ry="4.5" transform="rotate(18 194 64)" fill="#fff" opacity="0.55"/>
+    <!-- Plush round center knot -->
+    <ellipse cx="140" cy="89" rx="17" ry="14" fill="#ff9eb8" stroke="#533226" stroke-width="3.6"/>
+    <ellipse cx="134" cy="83" rx="6" ry="3.5" fill="#fff0f4" opacity="0.8"/>
+  </g>
+</svg>

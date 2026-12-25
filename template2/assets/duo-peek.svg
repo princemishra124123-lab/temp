@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" fill="none">
+  <!-- Caramel mochi bear peeking (left) -->
+  <g transform="translate(86 118)">
+    <!-- Green cozy coat peeking -->
+    <path d="M-54 72 C-54 34 -34 26 0 26 C34 26 54 34 54 72 Z" fill="#639a55" stroke="#533226" stroke-width="3.6"/>
+    <!-- Symmetric ears -->
+    <g transform="translate(-40 -31) rotate(-22)">
+      <circle cx="0" cy="0" r="14" fill="#d9a57c" stroke="#533226" stroke-width="3.5"/>
+      <circle cx="1" cy="1.5" r="7" fill="#7a4c32"/>
+    </g>
+    <g transform="translate(40 -31) rotate(22)">
+      <circle cx="0" cy="0" r="14" fill="#d9a57c" stroke="#533226" stroke-width="3.5"/>
+      <circle cx="-1" cy="1.5" r="7" fill="#7a4c32"/>
+    </g>
+    <!-- Mathematically G1-smooth golden mochi head -->
+    <path d="M0 -42 C34 -42 49 -20 52 8 C54 27 36 41 0 41 C-36 41 -54 27 -52 8 C-49 -20 -34 -42 0 -42 Z"
+          fill="#d9a57c" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+    <ellipse cx="-33" cy="10" rx="12" ry="8.5" fill="#ecc486" opacity="0.82"/>
+    <ellipse cx="33" cy="10" rx="12" ry="8.5" fill="#ecc486" opacity="0.82"/>
+    <circle cx="-20" cy="-2" r="4" fill="#533226"/>
+    <circle cx="20" cy="-2" r="4" fill="#533226"/>
+    <path d="M-3 7 C-4 15 -2 21 0.3 20.5 C2.5 20 4 14 3 7 Z" fill="#ea9ca0" stroke="#533226" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M-6 4 Q-3 8 0 5 Q3 8 6 4" stroke="#533226" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <!-- Cute green tree hood hat -->
+    <g transform="translate(0 -38)">
+      <path d="M-36 14 L-22 -14 L-12 -8 L0 -32 L12 -8 L22 -14 L36 14 Z" fill="#629855" stroke="#533226" stroke-width="3.4" stroke-linejoin="round"/>
+      <path d="M0 -42 L3 -35 L10 -34 L4 -29 L6 -22 L0 -26 L-6 -22 L-4 -29 L-10 -34 L-3 -35 Z" fill="#ffe066" stroke="#533226" stroke-width="2"/>
+      <circle cx="-12" cy="-2" r="3" fill="#ff9eb5"/>
+      <circle cx="12" cy="0" r="3" fill="#ffd970"/>
+    </g>
+  </g>
+
+  <!-- Pale-blue mochi panda peeking (right) -->
+  <g transform="translate(194 124)">
+    <path d="M-52 66 C-52 32 -32 24 0 24 C32 24 52 32 52 66 Z" fill="#e55f4a" stroke="#533226" stroke-width="3.6"/>
+    <circle cx="-41" cy="-31" r="13.5" fill="#633c26" stroke="#533226" stroke-width="3.4"/>
+    <circle cx="41" cy="-31" r="13.5" fill="#633c26" stroke="#533226" stroke-width="3.4"/>
+    <!-- Exact same mathematically G1-smooth golden mochi head -->
+    <path d="M0 -42 C34 -42 49 -20 52 8 C54 27 36 41 0 41 C-36 41 -54 27 -52 8 C-49 -20 -34 -42 0 -42 Z"
+          fill="#e2eaf5" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+    <ellipse cx="-33" cy="10" rx="12" ry="8.5" fill="#ecc0c9" opacity="0.86"/>
+    <ellipse cx="33" cy="10" rx="12" ry="8.5" fill="#ecc0c9" opacity="0.86"/>
+    <circle cx="-20" cy="-2" r="4" fill="#533226"/>
+    <circle cx="20" cy="-2" r="4" fill="#533226"/>
+    <path d="M-3 7 C-4 15 -2 21 0.3 20.5 C2.5 20 4 14 3 7 Z" fill="#ea9ca0" stroke="#533226" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M-6 4 Q-3 8 0 5 Q3 8 6 4" stroke="#533226" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <!-- Slouchy red Santa hat -->
+    <g transform="translate(4 -39) rotate(14)">
+      <path d="M-32 14 C-26 -20 -10 -34 10 -30 C24 -26 32 -10 34 14 Z" fill="#e96e59" stroke="#533226" stroke-width="3.4" stroke-linejoin="round"/>
+      <path d="M-36 14 C-36 6 -18 4 0 4 C18 4 36 6 36 14 C36 20 18 22 0 22 C-18 22 -36 20 -36 14 Z" fill="#eef2f6" stroke="#533226" stroke-width="3.2"/>
+      <circle cx="36" cy="2" r="8" fill="#eef2f6" stroke="#533226" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

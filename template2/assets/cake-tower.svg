@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 390" fill="none">
+  <!-- Soft halo behind glowing star topper -->
+  <g transform="translate(140 48)">
+    <circle cx="0" cy="0" r="34" fill="#ffe67a" opacity="0.34"/>
+    <path d="M0 -30 C4 -10 10 -6 30 -6 C12 4 10 10 18 28 C4 16 -4 16 -18 28 C-10 10 -12 4 -30 -6 C-10 -6 -4 -10 0 -30 Z"
+          fill="#ffd95e" stroke="#533226" stroke-width="3.4" stroke-linejoin="round"/>
+    <ellipse cx="-6" cy="-8" rx="5" ry="3.5" fill="#fff6cc" opacity="0.8"/>
+  </g>
+
+  <!-- Plump rounded tree trunk -->
+  <rect x="116" y="340" width="48" height="36" rx="10" fill="#a86d4d" stroke="#533226" stroke-width="3.8"/>
+  <!-- Cute tiny gift under tree -->
+  <g transform="translate(88 352)">
+    <rect x="-22" y="-12" width="44" height="30" rx="6" fill="#ffabc2" stroke="#533226" stroke-width="3.2"/>
+    <rect x="-6" y="-12" width="12" height="30" fill="#ffe072" stroke="#533226" stroke-width="2.6"/>
+  </g>
+  <g transform="translate(194 358)">
+    <rect x="-18" y="-10" width="36" height="24" rx="5" fill="#9cd8d1" stroke="#533226" stroke-width="3.2"/>
+    <rect x="-5" y="-10" width="10" height="24" fill="#f27a69" stroke="#533226" stroke-width="2.4"/>
+  </g>
+
+  <!-- Cozy fluffy scalloped pine tiers -->
+  <g fill="#649b44" stroke="#533226" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Bottom tier -->
+    <path d="M140 218 C104 260 56 300 32 326 C46 346 72 346 88 334 C106 350 130 350 140 338 C150 350 174 350 192 334 C208 346 234 346 248 326 C224 300 176 260 140 218 Z"/>
+    <!-- Middle tier -->
+    <path d="M140 156 C108 194 68 232 48 258 C60 276 84 276 100 264 C118 278 134 276 140 268 C146 276 162 278 180 264 C196 276 220 276 232 258 C212 232 172 194 140 156 Z"/>
+    <!-- Upper tier -->
+    <path d="M140 104 C112 136 82 172 68 194 C80 210 102 210 116 198 C128 210 152 210 164 198 C178 210 200 210 212 194 C198 172 168 136 140 104 Z"/>
+    <!-- Top cap -->
+    <path d="M140 68 C120 92 100 116 92 134 C104 148 122 146 140 138 C158 146 176 148 188 134 C180 116 160 92 140 68 Z"/>
+  </g>
+
+  <!-- Soft warm highlight tufts on left side of each tier -->
+  <g fill="#84ba5c" opacity="0.72">
+    <path d="M138 78 C124 96 110 114 104 128 C114 134 126 130 138 124 Z"/>
+    <path d="M138 116 C116 142 92 168 82 186 C94 194 114 188 138 180 Z"/>
+    <path d="M138 170 C112 200 80 232 66 250 C80 260 106 254 138 244 Z"/>
+    <path d="M138 232 C108 266 70 300 50 322 C66 332 100 326 138 314 Z"/>
+  </g>
+
+  <!-- Twinkling golden fairy garland swags -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M100 128 Q142 148 180 124" stroke="#ffe078" stroke-width="6.5"/>
+    <path d="M76 190 Q140 218 206 184" stroke="#ffe078" stroke-width="7"/>
+    <path d="M56 254 Q142 288 226 248" stroke="#ffe078" stroke-width="7.5"/>
+    <path d="M42 320 Q142 356 238 314" stroke="#ffe078" stroke-width="8"/>
+  </g>
+
+  <!-- Tiny glowing fairy light bulbs -->
+  <g fill="#fff9c4">
+    <circle cx="114" cy="133" r="4.5"/><circle cx="164" cy="131" r="4.5"/>
+    <circle cx="98" cy="196" r="5"/><circle cx="144" cy="204" r="5"/><circle cx="188" cy="192" r="5"/>
+    <circle cx="82" cy="262" r="5.5"/><circle cx="136" cy="272" r="5.5"/><circle cx="196" cy="260" r="5.5"/>
+    <circle cx="72" cy="328" r="5.5"/><circle cx="128" cy="338" r="5.5"/><circle cx="198" cy="328" r="5.5"/>
+  </g>
+
+  <!-- Cute glossy ornaments with specular dots -->
+  <g stroke="#533226" stroke-width="2.6">
+    <circle cx="122" cy="116" r="8" fill="#f26b5e"/>
+    <circle cx="158" cy="112" r="7" fill="#fff8f0"/>
+    <circle cx="102" cy="176" r="9" fill="#ffb6ca"/>
+    <circle cx="174" cy="172" r="9" fill="#f26b5e"/>
+    <circle cx="138" cy="162" r="7.5" fill="#9cd8d1"/>
+    <circle cx="82" cy="240" r="10" fill="#fff8f0"/>
+    <circle cx="152" cy="236" r="10" fill="#ffb6ca"/>
+    <circle cx="204" cy="236" r="9" fill="#f26b5e"/>
+    <circle cx="68" cy="304" r="10" fill="#f26b5e"/>
+    <circle cx="134" cy="302" r="10" fill="#fff8f0"/>
+    <circle cx="206" cy="302" r="9.5" fill="#9cd8d1"/>
+  </g>
+  <g fill="#fff" opacity="0.75">
+    <circle cx="119" cy="113" r="2.2"/><circle cx="99" cy="173" r="2.4"/><circle cx="171" cy="169" r="2.4"/>
+    <circle cx="149" cy="233" r="2.5"/><circle cx="201" cy="233" r="2.4"/><circle cx="65" cy="301" r="2.6"/>
+  </g>
+</svg>

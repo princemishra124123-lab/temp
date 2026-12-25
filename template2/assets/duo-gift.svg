@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" fill="none">
+  <defs>
+    <clipPath id="giftBoxFrontClip">
+      <rect x="64" y="216" width="232" height="90" rx="4"/>
+    </clipPath>
+    <linearGradient id="boxWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9725c"/>
+      <stop offset="100%" stop-color="#dd5d47"/>
+    </linearGradient>
+    <linearGradient id="hatRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2836f"/>
+      <stop offset="100%" stop-color="#e1604c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Inside back rim of open gift box -->
+  <path d="M62 214 L78 198 L282 198 L298 214 Z" fill="#b84a39" stroke="#533226" stroke-width="3.6" stroke-linejoin="round"/>
+
+  <!-- ================= LEFT: CARAMEL MOCHI BEAR ================= -->
+  <g transform="translate(116 146) rotate(-4)">
+    <!-- Soft symmetric ears -->
+    <g transform="translate(-40 -31) rotate(-26)">
+      <circle cx="0" cy="0" r="15.5" fill="#d9a57c" stroke="#533226" stroke-width="3.8"/>
+      <circle cx="1" cy="1.5" r="8.5" fill="#7a4c32" stroke="#533226" stroke-width="2.2"/>
+    </g>
+    <g transform="translate(40 -31) rotate(26)">
+      <circle cx="0" cy="0" r="15.5" fill="#d9a57c" stroke="#533226" stroke-width="3.8"/>
+      <circle cx="-1" cy="1.5" r="8.5" fill="#7a4c32" stroke="#533226" stroke-width="2.2"/>
+    </g>
+
+    <!-- Lower torso extending cleanly into gift box -->
+    <path d="M-46 28 L-46 78 L46 78 L46 28 Z" fill="#d9a57c" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+
+    <!-- Mathematically G1-smooth golden mochi head -->
+    <path d="M0 -42 C34 -42 49 -20 52 8 C54 27 36 41 0 41 C-36 41 -54 27 -52 8 C-49 -20 -34 -42 0 -42 Z"
+          fill="#d9a57c" stroke="#533226" stroke-width="3.9" stroke-linejoin="round"/>
+    <!-- Soft blend over inner top torso seam so head & body flow like one squishy mochi -->
+    <ellipse cx="0" cy="39" rx="41" ry="12" fill="#d9a57c"/>
+
+    <!-- Soft warm peach cheeks (wide & low) -->
+    <ellipse cx="-34" cy="10" rx="13" ry="9.5" fill="#ecc486" opacity="0.82"/>
+    <ellipse cx="34" cy="10" rx="13" ry="9.5" fill="#ecc486" opacity="0.82"/>
+
+    <!-- Perfectly centered wide-set eyes -->
+    <circle cx="-21" cy="-2" r="4.6" fill="#533226"/>
+    <circle cx="21" cy="-2" r="4.6" fill="#533226"/>
+
+    <!-- Crisp centered w-mouth + happy pink tongue -->
+    <path d="M-3.5 7 C-4.5 16 -2 23 0.2 22.5 C2.5 22 4.5 15 3.5 7 Z"
+          fill="#ea9ca0" stroke="#533226" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M-6.5 4 Q-3.2 8.5 0 5 Q3.2 8.5 6.5 4"
+          stroke="#533226" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Cute symmetric waving stubby paws -->
+    <path d="M-24 52 C-39 54 -48 42 -46 28 C-45 19 -37 18 -32 24 C-28 21 -24 26 -25 33 C-26 39 -27 42 -24 45"
+          fill="#d9a57c" stroke="#533226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-38 29 C-33 30 -32 35 -35 38" stroke="#533226" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+    <path d="M24 52 C39 54 48 42 46 28 C45 19 37 18 32 24 C28 21 24 26 25 33 C26 39 27 42 24 45"
+          fill="#d9a57c" stroke="#533226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M38 29 C33 30 32 35 35 38" stroke="#533226" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+    <!-- Slouchy red Santa hat centered on crown -->
+    <g transform="translate(-4 -39) rotate(-14)">
+      <path d="M-36 14 C-28 -24 -8 -42 10 -40 C24 -38 34 -16 36 14 Z"
+            fill="url(#hatRed)" stroke="#533226" stroke-width="3.7" stroke-linejoin="round"/>
+      <path d="M-12 -30 C4 -32 16 -16 22 4" stroke="#f7a896" stroke-width="3.4" stroke-linecap="round" opacity="0.65" fill="none"/>
+      <path d="M-40 14 C-40 5 -22 2 0 2 C22 2 40 5 40 14 C40 22 22 23 0 23 C-22 23 -40 22 -40 14 Z"
+            fill="#eef2f6" stroke="#533226" stroke-width="3.5" stroke-linejoin="round"/>
+      <circle cx="-41" cy="-2" r="9.5" fill="#eef2f6" stroke="#533226" stroke-width="3.3"/>
+    </g>
+  </g>
+
+  <!-- ================= RIGHT: PALE-BLUE MOCHI PANDA ================= -->
+  <g transform="translate(234 150) rotate(4)">
+    <!-- Soft symmetric chocolate ears -->
+    <circle cx="-41" cy="-31" r="14.5" fill="#633c26" stroke="#533226" stroke-width="3.5"/>
+    <circle cx="41" cy="-31" r="14.5" fill="#633c26" stroke="#533226" stroke-width="3.5"/>
+
+    <!-- Lower torso extending cleanly into gift box -->
+    <path d="M-46 26 L-46 74 L46 74 L46 26 Z" fill="#e2eaf5" stroke="#533226" stroke-width="3.8" stroke-linejoin="round"/>
+
+    <!-- Exact same mathematically G1-smooth golden mochi head -->
+    <path d="M0 -42 C34 -42 49 -20 52 8 C54 27 36 41 0 41 C-36 41 -54 27 -52 8 C-49 -20 -34 -42 0 -42 Z"
+          fill="#e2eaf5" stroke="#533226" stroke-width="3.9" stroke-linejoin="round"/>
+    <ellipse cx="0" cy="39" rx="41" ry="12" fill="#e2eaf5"/>
+
+    <!-- Rosy cheeks (wide & low) -->
+    <ellipse cx="-34" cy="10" rx="13" ry="9.5" fill="#ecc0c9" opacity="0.86"/>
+    <ellipse cx="34" cy="10" rx="13" ry="9.5" fill="#ecc0c9" opacity="0.86"/>
+
+    <!-- Perfectly centered wide-set eyes -->
+    <circle cx="-21" cy="-2" r="4.6" fill="#533226"/>
+    <circle cx="21" cy="-2" r="4.6" fill="#533226"/>
+
+    <!-- Crisp centered w-mouth + happy pink tongue -->
+    <path d="M-3.5 7 C-4.5 16 -2 23 0.2 22.5 C2.5 22 4.5 15 3.5 7 Z"
+          fill="#ea9ca0" stroke="#533226" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M-6.5 4 Q-3.2 8.5 0 5 Q3.2 8.5 6.5 4"
+          stroke="#533226" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Cute chocolate-brown bow collar above box rim -->
+    <path d="M-34 32 Q0 46 34 32" stroke="#633c26" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+    <g transform="translate(0 40)">
+      <ellipse cx="-6.5" cy="4" rx="7" ry="8" transform="rotate(-14 -6.5 4)" fill="#633c26"/>
+      <ellipse cx="6.5" cy="4" rx="7" ry="8" transform="rotate(14 6.5 4)" fill="#633c26"/>
+      <circle cx="0" cy="-1" r="4.6" fill="#633c26"/>
+    </g>
+
+    <!-- Cute symmetric waving stubby paws -->
+    <path d="M-24 52 C-39 54 -48 42 -46 28 C-45 19 -37 18 -32 24 C-28 21 -24 26 -25 33 C-26 39 -27 42 -24 45"
+          fill="#e2eaf5" stroke="#533226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-38 29 C-33 30 -32 35 -35 38" stroke="#533226" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+    <path d="M24 52 C39 54 48 42 46 28 C45 19 37 18 32 24 C28 21 24 26 25 33 C26 39 27 42 24 45"
+          fill="#e2eaf5" stroke="#533226" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M38 29 C33 30 32 35 35 38" stroke="#533226" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+    <!-- Slouchy red Santa hat centered on crown -->
+    <g transform="translate(4 -39) rotate(14)">
+      <path d="M-36 14 C-30 -24 -12 -40 8 -38 C24 -36 34 -16 36 14 Z"
+            fill="url(#hatRed)" stroke="#533226" stroke-width="3.7" stroke-linejoin="round"/>
+      <path d="M-12 -28 C4 -30 16 -14 20 5" stroke="#f7a896" stroke-width="3.4" stroke-linecap="round" opacity="0.65" fill="none"/>
+      <path d="M-40 14 C-40 5 -22 2 0 2 C22 2 40 5 40 14 C40 22 22 23 0 23 C-22 23 -40 22 -40 14 Z"
+            fill="#eef2f6" stroke="#533226" stroke-width="3.5" stroke-linejoin="round"/>
+      <circle cx="41" cy="-2" r="9.5" fill="#eef2f6" stroke="#533226" stroke-width="3.3"/>
+    </g>
+  </g>
+
+  <!-- ================= CORAL & MINT SNOWFLAKE GIFT BOX ================= -->
+  <g id="gift-box">
+    <path d="M64 214 L296 214 L292 308 L68 308 Z" fill="url(#boxWall)" stroke="#533226" stroke-width="4" stroke-linejoin="round"/>
+    <g clip-path="url(#giftBoxFrontClip)" stroke="#fff7f0" stroke-linecap="round" opacity="0.82">
+      <g transform="translate(110 256)" stroke-width="3.2">
+        <line x1="0" y1="-22" x2="0" y2="22"/>
+        <line x1="-19" y1="-11" x2="19" y2="11"/>
+        <line x1="-19" y1="11" x2="19" y2="-11"/>
+        <path d="M-5 -15 L0 -10 L5 -15 M-5 15 L0 10 L5 15" stroke-width="2.4" fill="none"/>
+      </g>
+      <g transform="translate(248 260)" stroke-width="3.2">
+        <line x1="0" y1="-22" x2="0" y2="22"/>
+        <line x1="-19" y1="-11" x2="19" y2="11"/>
+        <line x1="-19" y1="11" x2="19" y2="-11"/>
+        <path d="M-5 -15 L0 -10 L5 -15 M-5 15 L0 10 L5 15" stroke-width="2.4" fill="none"/>
+      </g>
+      <g fill="#fff7f0" stroke="none">
+        <circle cx="80" cy="236" r="3"/><circle cx="136" cy="232" r="2.8"/>
+        <circle cx="144" cy="284" r="3"/><circle cx="86" cy="292" r="2.5"/>
+        <circle cx="212" cy="236" r="3"/><circle cx="274" cy="234" r="2.8"/>
+        <circle cx="216" cy="286" r="2.8"/><circle cx="272" cy="288" r="2.5"/>
+      </g>
+    </g>
+    <rect x="160" y="214" width="38" height="94" fill="#90d6bc" stroke="#533226" stroke-width="3.2"/>
+    <rect x="160" y="214" width="7" height="94" fill="#e9f8f2" opacity="0.8"/>
+    <rect x="191" y="214" width="7" height="94" fill="#e9f8f2" opacity="0.8"/>
+    <path d="M62 214 L298 214" stroke="#533226" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

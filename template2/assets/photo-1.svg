@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" fill="none">
+  <defs>
+    <linearGradient id="twilightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c3050"/>
+      <stop offset="56%" stop-color="#6e4b64"/>
+      <stop offset="100%" stop-color="#e59772"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#fff8c8"/>
+      <stop offset="50%" stop-color="#ffc15a" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffc15a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="260" fill="url(#twilightSky)"/>
+  <circle cx="160" cy="96" r="106" fill="url(#heroGlow)"/>
+
+  <!-- Twinkling night stars & distant glowing lanterns -->
+  <g fill="#fff8d6">
+    <circle cx="44" cy="36" r="2.5"/><circle cx="96" cy="24" r="2"/><circle cx="222" cy="28" r="2.4"/>
+    <circle cx="278" cy="48" r="2"/><circle cx="32" cy="116" r="2"/><circle cx="290" cy="126" r="2.2"/>
+  </g>
+  <g stroke="#533226" stroke-width="1.6">
+    <rect x="48" y="68" width="22" height="28" rx="9" fill="#ffd978" opacity="0.88"/>
+    <rect x="248" y="54" width="24" height="30" rx="10" fill="#ffca62" opacity="0.88"/>
+    <rect x="272" y="138" width="16" height="20" rx="7" fill="#ffe188" opacity="0.8"/>
+  </g>
+
+  <!-- Hero glowing floating heart lantern -->
+  <g transform="translate(160 88)">
+    <path d="M-34 -24 C-34 -56 34 -56 34 -24 L24 46 L-24 46 Z" fill="#ffe78a" stroke="#533226" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M-12 -36 C-12 0 -8 24 -8 46 M12 -36 C12 0 8 24 8 46" stroke="#f0a83e" stroke-width="2" opacity="0.48"/>
+    <ellipse cx="0" cy="44" rx="16" ry="5" fill="#fff7c4"/>
+    <path d="M0 18 C-14 6 -15 -8 -6 -10 C-2 -11 0 -6 0 -6 C0 -6 2 -11 6 -10 C15 -8 14 6 0 18 Z"
+          fill="#f27a68" stroke="#533226" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Caramel mochi bear (left) holding up lantern with paws -->
+  <g transform="translate(96 196)">
+    <!-- Raised little arm reaching lantern (behind head) -->
+    <path d="M22 6 C34 -20 44 -42 46 -56" stroke="#533226" stroke-width="18" stroke-linecap="round"/>
+    <path d="M22 6 C34 -20 44 -42 46 -56" stroke="#d9a57c" stroke-width="11.5" stroke-linecap="round"/>
+    <circle cx="-30" cy="-24" r="12" fill="#d8a278" stroke="#533226" stroke-width="3.2"/>
+    <circle cx="30" cy="-24" r="12" fill="#d8a278" stroke="#533226" stroke-width="3.2"/>
+    <ellipse cx="-26" cy="48" rx="34" ry="42" fill="#d9a57c" stroke="#533226" stroke-width="3.4"/>
+    <path d="M0 -42 C34 -42 49 -20 52 8 C54 27 36 41 0 41 C-36 41 -54 27 -52 8 C-49 -20 -34 -42 0 -42 Z"
+          transform="scale(0.8)" fill="#d9a57c" stroke="#533226" stroke-width="4.2" stroke-linejoin="round"/>
+    <ellipse cx="-26" cy="8" rx="9" ry="6.8" fill="#ecc486" opacity="0.82"/>
+    <ellipse cx="26" cy="8" rx="9" ry="6.8" fill="#ecc486" opacity="0.82"/>
+    <circle cx="-14" cy="-2" r="3" fill="#533226"/><circle cx="14" cy="-2" r="3" fill="#533226"/>
+    <path d="M-4 5 Q0 10 4 5" stroke="#533226" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Pale-blue mochi panda (right) holding up lantern -->
+  <g transform="translate(224 198)">
+    <path d="M-22 6 C-34 -20 -44 -42 -46 -58" stroke="#533226" stroke-width="18" stroke-linecap="round"/>
+    <path d="M-22 6 C-34 -20 -44 -42 -46 -58" stroke="#e2eaf5" stroke-width="11.5" stroke-linecap="round"/>
+    <circle cx="-30" cy="-24" r="11.5" fill="#633c26" stroke="#533226" stroke-width="3.2"/>
+    <circle cx="30" cy="-24" r="11.5" fill="#633c26" stroke="#533226" stroke-width="3.2"/>
+    <ellipse cx="22" cy="48" rx="34" ry="42" fill="#e2eaf5" stroke="#533226" stroke-width="3.4"/>
+    <path d="M0 -42 C34 -42 49 -20 52 8 C54 27 36 41 0 41 C-36 41 -54 27 -52 8 C-49 -20 -34 -42 0 -42 Z"
+          transform="scale(0.8)" fill="#e2eaf5" stroke="#533226" stroke-width="4.2" stroke-linejoin="round"/>
+    <ellipse cx="-26" cy="8" rx="9" ry="6.8" fill="#ecc0c9" opacity="0.86"/>
+    <ellipse cx="26" cy="8" rx="9" ry="6.8" fill="#ecc0c9" opacity="0.86"/>
+    <circle cx="-14" cy="-2" r="3" fill="#533226"/><circle cx="14" cy="-2" r="3" fill="#533226"/>
+    <path d="M-4 5 Q0 10 4 5" stroke="#533226" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
