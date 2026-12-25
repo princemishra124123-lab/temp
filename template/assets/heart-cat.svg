@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" fill="none">
+  <!-- White sticker halo -->
+  <g stroke="#ffffff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M58 84 L48 34 C66 30 90 50 100 58 C114 54 134 54 148 58 C158 50 182 30 200 34 L190 84 C208 106 208 150 192 178 C178 202 152 212 124 212 C96 212 70 202 56 178 C40 150 40 106 58 84 Z"/>
+    <path d="M124 196 C78 164 66 122 86 108 C100 98 118 108 124 120 C130 108 148 98 162 108 C182 122 170 164 124 196 Z"/>
+  </g>
+
+  <!-- Floating mini hearts -->
+  <g fill="#f25d82" stroke="#2e1f1c" stroke-width="2.5">
+    <path d="M188 70 C176 61 174 49 182 47 C185 46 188 50 188 50 C188 50 191 46 194 47 C202 49 200 61 188 70 Z" transform="rotate(14 188 58)"/>
+    <path d="M210 98 C202 92 201 84 206 83 C208 82 210 85 210 85 C210 85 212 82 214 83 C219 84 218 92 210 98 Z" transform="rotate(24 210 90)"/>
+    <circle cx="170" cy="40" r="4" fill="#ff9cc0" stroke="none"/>
+  </g>
+
+  <!-- Calico cat body/head silhouette -->
+  <path d="M58 86 L48 34 C66 30 90 50 100 58 C114 54 134 54 148 58 C158 50 182 30 200 34 L190 86 C208 110 208 154 190 184 C174 208 150 214 124 214 C98 214 74 208 58 184 C40 154 40 110 58 86 Z"
+        fill="#fffdf8" stroke="#2e1f1c" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Calico peach & warm brown patches -->
+  <path d="M54 58 C56 38 66 36 88 52 C82 78 62 94 50 96 C46 84 50 70 54 58 Z" fill="#f3b17c"/>
+  <path d="M188 60 C186 42 178 38 156 54 C160 72 174 88 192 92 C196 80 192 70 188 60 Z" fill="#8e624d"/>
+  <!-- Inner ears -->
+  <path d="M60 66 L55 44 C64 43 76 50 82 57 Z" fill="#ffc6d9"/>
+  <path d="M188 66 L193 44 C184 43 172 50 166 57 Z" fill="#ffc6d9"/>
+
+  <!-- Joyful closed smiling eyes -->
+  <path d="M84 96 Q96 84 106 96" stroke="#2e1f1c" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  <path d="M142 96 Q152 84 164 96" stroke="#2e1f1c" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Rosy blush cheeks -->
+  <ellipse cx="78" cy="108" rx="13" ry="7.5" fill="#ffb0cb" opacity="0.75"/>
+  <ellipse cx="170" cy="108" rx="13" ry="7.5" fill="#ffb0cb" opacity="0.75"/>
+
+  <!-- Happy w-mouth -->
+  <path d="M114 106 Q119 113 124 106 Q129 113 134 106" stroke="#2e1f1c" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Big plump rosy heart being hugged -->
+  <path d="M124 204 C70 168 62 124 86 112 C102 104 118 114 124 126 C130 114 146 104 162 112 C186 124 178 168 124 204 Z"
+        fill="#f26686" stroke="#2e1f1c" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Heart glossy highlight -->
+  <ellipse cx="96" cy="130" rx="9" ry="14" fill="#ffa3b8" opacity="0.65" transform="rotate(-24 96 130)"/>
+  <circle cx="92" cy="150" r="4" fill="#ffc4d2" opacity="0.75"/>
+
+  <!-- Cute hugging paws -->
+  <ellipse cx="76" cy="166" rx="19" ry="15" transform="rotate(24 76 166)" fill="#fffdf8" stroke="#2e1f1c" stroke-width="4.5"/>
+  <ellipse cx="172" cy="166" rx="19" ry="15" transform="rotate(-24 172 166)" fill="#f3b17c" stroke="#2e1f1c" stroke-width="4.5"/>
+</svg>

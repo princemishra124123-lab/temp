@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" fill="none">
+  <!-- White sticker halo -->
+  <g stroke="#ffffff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M36 120 L48 44 C50 32 60 26 72 28 L188 46 C200 48 206 58 204 70 L196 126 L220 134 C228 137 232 146 230 155 L214 214 C210 226 198 232 186 228 L44 196 C32 192 26 180 30 168 L42 124 Z"/>
+  </g>
+
+  <!-- Open lid -->
+  <g transform="translate(122 86) rotate(8)">
+    <rect x="-78" y="-56" width="156" height="106" rx="16" fill="#ffc6dc" stroke="#2e1f1c" stroke-width="5"/>
+    <rect x="-66" y="-44" width="132" height="82" rx="10" fill="#ffe6ef" stroke="#2e1f1c" stroke-width="3.2"/>
+    <!-- Cute heart emblem inside lid -->
+    <path d="M0 16 C-24 0 -24 -22 -10 -24 C-3 -25 0 -17 0 -17 C0 -17 3 -25 10 -24 C24 -22 24 0 0 16 Z" fill="#f58ab3" stroke="#2e1f1c" stroke-width="3.5"/>
+    <ellipse cx="-8" cy="-14" rx="3" ry="5" fill="#fff0f5" opacity="0.7" transform="rotate(-18 -8 -14)"/>
+  </g>
+
+  <!-- Suitcase bottom box -->
+  <path d="M40 124 L216 146 L202 214 C199 224 190 229 180 227 L42 198 C32 195 28 186 30 176 Z" fill="#f99bc0" stroke="#2e1f1c" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Top deck surface -->
+  <path d="M40 124 L74 102 L226 122 L216 146 Z" fill="#ffdae8" stroke="#2e1f1c" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Brass handle -->
+  <path d="M98 206 C96 220 132 228 138 214" fill="none" stroke="#2e1f1c" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Knobs -->
+  <circle cx="182" cy="186" r="8" fill="#fff7f0" stroke="#2e1f1c" stroke-width="3"/>
+  <circle cx="160" cy="182" r="5" fill="#d7e0ac" stroke="#2e1f1c" stroke-width="2.5"/>
+  <!-- Clasp -->
+  <rect x="108" y="160" width="22" height="14" rx="4" fill="#fff5eb" stroke="#2e1f1c" stroke-width="3" transform="rotate(9 119 167)"/>
+
+  <!-- Vinyl record resting on top deck -->
+  <g transform="translate(124 128) rotate(8) scale(1 0.42)">
+    <circle cx="0" cy="0" r="66" fill="#231d1f" stroke="#2e1f1c" stroke-width="8"/>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#4a4044" stroke-width="3"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#4a4044" stroke-width="3"/>
+    <circle cx="0" cy="0" r="24" fill="#ff9cc0" stroke="#2e1f1c" stroke-width="5"/>
+    <circle cx="0" cy="0" r="5.5" fill="#fff5f8"/>
+  </g>
+
+  <!-- Tonearm -->
+  <path d="M196 122 L152 128" stroke="#fff8f3" stroke-width="6" stroke-linecap="round"/>
+  <path d="M196 122 L152 128" stroke="#2e1f1c" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="198" cy="122" r="9" fill="#d7e0ac" stroke="#2e1f1c" stroke-width="3.2"/>
+
+  <!-- Floating cute music notes -->
+  <g fill="#2e1f1c" transform="translate(206 32) rotate(12)">
+    <rect x="10" y="0" width="4.5" height="28" rx="2"/>
+    <rect x="26" y="-4" width="4.5" height="28" rx="2"/>
+    <path d="M10 0 L30 -6 L30 2 L10 8 Z"/>
+    <ellipse cx="8" cy="28" rx="7" ry="5" transform="rotate(-18 8 28)"/>
+    <ellipse cx="24" cy="24" rx="7" ry="5" transform="rotate(-18 24 24)"/>
+  </g>
+  <g fill="#f072a0" transform="translate(28 54) rotate(-14)">
+    <rect x="9" y="0" width="4" height="22" rx="2"/>
+    <path d="M9 0 C18 2 22 8 18 14 C16 10 13 8 9 7 Z"/>
+    <ellipse cx="7" cy="22" rx="6" ry="4.5" transform="rotate(-18 7 22)"/>
+  </g>
+</svg>

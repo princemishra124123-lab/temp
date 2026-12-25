@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <defs>
+    <filter id="stickerShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#7c3e55" flood-opacity="0.14"/>
+    </filter>
+    <pattern id="gingham" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#ffeaf1"/>
+      <rect width="6" height="12" fill="#ff9cc0" opacity="0.55"/>
+      <rect width="12" height="6" fill="#ff9cc0" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <g filter="url(#stickerShadow)">
+    <!-- White sticker halo -->
+    <g stroke="#ffffff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M56 76 L46 28 C58 24 84 42 96 52 C110 48 130 48 144 52 C156 42 182 24 194 28 L184 76 C198 92 198 118 182 134 C166 149 144 150 120 150 C96 150 74 149 58 134 C42 118 42 92 56 76 Z"/>
+      <ellipse cx="76" cy="144" rx="22" ry="13"/>
+      <ellipse cx="164" cy="144" rx="22" ry="13"/>
+    </g>
+
+    <!-- Cat ears & head -->
+    <path d="M56 76 L46 28 C58 24 84 42 96 52 C110 48 130 48 144 52 C156 42 182 24 194 28 L184 76 C198 92 198 118 182 134 C166 149 144 150 120 150 C96 150 74 149 58 134 C42 118 42 92 56 76 Z"
+          fill="#fffdf9" stroke="#2e1f1c" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Inner ears -->
+    <path d="M58 64 L53 38 C63 36 78 46 86 55 Z" fill="#ffd2e2"/>
+    <path d="M182 64 L187 38 C177 36 162 46 154 55 Z" fill="#ffd2e2"/>
+
+    <!-- Soft forehead shade -->
+    <ellipse cx="120" cy="64" rx="48" ry="11" fill="#fff3e9" opacity="0.6"/>
+
+    <!-- Cute rosy cheeks -->
+    <ellipse cx="78" cy="108" rx="14" ry="8.5" fill="#ffb8cf" opacity="0.78"/>
+    <ellipse cx="162" cy="108" rx="14" ry="8.5" fill="#ffb8cf" opacity="0.78"/>
+
+    <!-- Sweet eyes -->
+    <ellipse cx="90" cy="96" rx="5.5" ry="7" fill="#2e1f1c"/>
+    <circle cx="88.5" cy="93.5" r="2" fill="#ffffff"/>
+    <ellipse cx="150" cy="96" rx="5.5" ry="7" fill="#2e1f1c"/>
+    <circle cx="148.5" cy="93.5" r="2" fill="#ffffff"/>
+
+    <!-- Cute button nose & w-smile -->
+    <ellipse cx="120" cy="104" rx="5" ry="3.8" fill="#f5a2be" stroke="#2e1f1c" stroke-width="2.5"/>
+    <path d="M111 111 Q115.5 117 120 110.5 Q124.5 117 129 111" stroke="#2e1f1c" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Whiskers -->
+    <g stroke="#2e1f1c" stroke-width="3.2" stroke-linecap="round">
+      <line x1="40" y1="92" x2="62" y2="96"/>
+      <line x1="36" y1="106" x2="60" y2="105"/>
+      <line x1="178" y1="96" x2="200" y2="92"/>
+      <line x1="180" y1="105" x2="204" y2="106"/>
+    </g>
+
+    <!-- Pastel pink gingham bow on right ear -->
+    <g transform="translate(158 46) rotate(22)">
+      <path d="M0 0 C-18 -20 -34 -8 -28 8 C-24 20 -8 12 0 4 Z" fill="url(#gingham)" stroke="#2e1f1c" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M0 0 C18 -20 34 -8 28 8 C24 20 8 12 0 4 Z" fill="url(#gingham)" stroke="#2e1f1c" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="0" cy="2" r="9.5" fill="#ff9cc0" stroke="#2e1f1c" stroke-width="4"/>
+      <circle cx="-3" cy="-1" r="2.2" fill="#ffe6ef"/>
+    </g>
+
+    <!-- Resting little paws -->
+    <ellipse cx="76" cy="144" rx="20" ry="11.5" fill="#fffdf9" stroke="#2e1f1c" stroke-width="5"/>
+    <path d="M70 142 V149 M82 142 V149" stroke="#2e1f1c" stroke-width="2.6" stroke-linecap="round" opacity="0.65"/>
+    <ellipse cx="164" cy="144" rx="20" ry="11.5" fill="#fffdf9" stroke="#2e1f1c" stroke-width="5"/>
+    <path d="M158 142 V149 M170 142 V149" stroke="#2e1f1c" stroke-width="2.6" stroke-linecap="round" opacity="0.65"/>
+  </g>
+</svg>

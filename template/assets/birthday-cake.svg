@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" fill="none">
+  <defs>
+    <linearGradient id="sponge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe7c7"/>
+      <stop offset="100%" stop-color="#f7cfa0"/>
+    </linearGradient>
+    <linearGradient id="frostPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd5e4"/>
+      <stop offset="100%" stop-color="#f99bc0"/>
+    </linearGradient>
+    <linearGradient id="plateGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0e3da"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Scalloped ceramic plate shadow -->
+  <ellipse cx="140" cy="224" rx="116" ry="22" fill="#d994ad" opacity="0.28"/>
+
+  <!-- Plate -->
+  <ellipse cx="140" cy="216" rx="112" ry="22" fill="url(#plateGrad)" stroke="#2e1f1c" stroke-width="4.5"/>
+  <ellipse cx="140" cy="212" rx="88" ry="14" fill="none" stroke="#d5c0b5" stroke-width="2.5"/>
+
+  <!-- Cake lower sponge body -->
+  <path d="M52 124 L52 194 C52 212 92 222 140 222 C188 222 228 212 228 194 L228 124 Z" fill="url(#sponge)" stroke="#2e1f1c" stroke-width="4.8" stroke-linejoin="round"/>
+
+  <!-- Strawberry cream filling stripe -->
+  <path d="M52 162 C82 176 198 176 228 162 L228 176 C198 190 82 190 52 176 Z" fill="#ffb8d1" stroke="#2e1f1c" stroke-width="3"/>
+  <path d="M52 160 C82 174 198 174 228 160 L228 166 C198 180 82 180 52 166 Z" fill="#fffaf5"/>
+
+  <!-- Glossy pink dripping glaze -->
+  <path d="M50 116 C50 96 90 86 140 86 C190 86 230 96 230 116 L230 132
+           C222 144 214 144 210 132 C206 122 198 122 194 144 C190 158 176 158 174 142
+           C172 130 160 130 156 148 C152 162 138 160 136 144 C134 132 122 134 118 152
+           C114 166 98 164 96 146 C94 130 82 132 78 144 C74 156 60 152 56 138 C52 132 50 124 50 116 Z"
+        fill="url(#frostPink)" stroke="#2e1f1c" stroke-width="4.8" stroke-linejoin="round"/>
+
+  <!-- Top cream surface -->
+  <ellipse cx="140" cy="112" rx="88" ry="26" fill="#fffaf5" stroke="#2e1f1c" stroke-width="4.5"/>
+
+  <!-- Piped frosting swirls around top rim -->
+  <g fill="#fff8f3" stroke="#2e1f1c" stroke-width="3.2">
+    <circle cx="72" cy="108" r="10"/>
+    <circle cx="96" cy="100" r="10"/>
+    <circle cx="122" cy="95" r="10"/>
+    <circle cx="158" cy="95" r="10"/>
+    <circle cx="184" cy="100" r="10"/>
+    <circle cx="208" cy="108" r="10"/>
+    <circle cx="90" cy="126" r="10"/>
+    <circle cx="118" cy="132" r="10"/>
+    <circle cx="162" cy="132" r="10"/>
+    <circle cx="190" cy="126" r="10"/>
+  </g>
+
+  <!-- Cute fresh strawberries on top -->
+  <g stroke="#2e1f1c" stroke-width="3">
+    <g transform="translate(86 98) rotate(-14)">
+      <path d="M0 -14 C10 -12 12 0 0 12 C-12 0 -10 -12 0 -14 Z" fill="#f56588"/>
+      <path d="M-7 -12 L0 -7 L7 -12 L2 -15 L0 -12 L-2 -15 Z" fill="#8dbb5e" stroke-width="2"/>
+      <circle cx="-3" cy="-4" r="1" fill="#ffe5ec" stroke="none"/>
+      <circle cx="3" cy="1" r="1" fill="#ffe5ec" stroke="none"/>
+    </g>
+    <g transform="translate(194 98) rotate(14)">
+      <path d="M0 -14 C10 -12 12 0 0 12 C-12 0 -10 -12 0 -14 Z" fill="#f56588"/>
+      <path d="M-7 -12 L0 -7 L7 -12 L2 -15 L0 -12 L-2 -15 Z" fill="#8dbb5e" stroke-width="2"/>
+      <circle cx="-3" cy="-4" r="1" fill="#ffe5ec" stroke="none"/>
+      <circle cx="3" cy="1" r="1" fill="#ffe5ec" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Colorful tiny sprinkles -->
+  <g stroke-linecap="round" stroke-width="4.5">
+    <line x1="112" y1="112" x2="120" y2="110" stroke="#ff7ea8"/>
+    <line x1="146" y1="118" x2="154" y2="115" stroke="#a6c66a"/>
+    <line x1="166" y1="108" x2="173" y2="112" stroke="#ffd166"/>
+    <line x1="128" y1="108" x2="134" y2="113" stroke="#9ec5fe"/>
+    <line x1="100" y1="118" x2="107" y2="121" stroke="#ffd166"/>
+    <line x1="138" y1="126" x2="145" y2="126" stroke="#ff7ea8"/>
+    <line x1="178" y1="118" x2="184" y2="114" stroke="#a6c66a"/>
+  </g>
+</svg>

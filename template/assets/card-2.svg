@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <pattern id="picnicCheck" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#fff7f0"/>
+      <rect width="16" height="32" fill="#ffd3e2" opacity="0.72"/>
+      <rect width="32" height="16" fill="#ffd3e2" opacity="0.72"/>
+    </pattern>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff9ef"/>
+      <stop offset="100%" stop-color="#fce5ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bgSky)"/>
+
+  <!-- Picnic blanket -->
+  <path d="M-20 180 L340 164 L340 340 L-20 340 Z" fill="url(#picnicCheck)" stroke="#e4b3c5" stroke-width="2"/>
+
+  <!-- Cute ceramic plate -->
+  <ellipse cx="160" cy="218" rx="92" ry="30" fill="#fffdf9" stroke="#4d352e" stroke-width="4"/>
+  <ellipse cx="160" cy="214" rx="72" ry="20" fill="#fff2e8" stroke="#d8beb0" stroke-width="2"/>
+
+  <!-- Strawberry shortcake slice -->
+  <g transform="translate(160 170)">
+    <!-- Back cake body -->
+    <path d="M-56 32 L54 14 L54 -36 L-56 -16 Z" fill="#ffe6bf" stroke="#4d352e" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Cream middle stripe -->
+    <path d="M-56 8 L54 -10 L54 2 L-56 20 Z" fill="#fffdf8" stroke="#4d352e" stroke-width="2.5"/>
+    <!-- Strawberries inside cream -->
+    <circle cx="-30" cy="8" r="6" fill="#f26b8a"/>
+    <circle cx="-6" cy="4" r="6" fill="#f26b8a"/>
+    <circle cx="18" cy="0" r="6" fill="#f26b8a"/>
+    <circle cx="40" cy="-4" r="5" fill="#f26b8a"/>
+    <!-- Frosting top triangle -->
+    <path d="M-56 -16 L54 -36 L-10 -64 Z" fill="#fffaf5" stroke="#4d352e" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Big strawberry on top -->
+    <g transform="translate(-8 -60)">
+      <path d="M0 -22 C16 -18 18 2 0 18 C-18 2 -16 -18 0 -22 Z" fill="#f45e80" stroke="#4d352e" stroke-width="3.5"/>
+      <path d="M-11 -18 L0 -10 L11 -18 L4 -24 L0 -19 L-4 -24 Z" fill="#9bc56a" stroke="#4d352e" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="-5" cy="-6" r="1.8" fill="#ffe4eb"/>
+      <circle cx="5" cy="-2" r="1.8" fill="#ffe4eb"/>
+      <circle cx="-1" cy="6" r="1.8" fill="#ffe4eb"/>
+    </g>
+    <!-- Cute happy face on cake -->
+    <circle cx="-20" cy="24" r="3" fill="#4d352e"/>
+    <circle cx="4" cy="20" r="3" fill="#4d352e"/>
+    <path d="M-12 24 Q-8 29 -4 23" stroke="#4d352e" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <ellipse cx="-28" cy="28" rx="5" ry="3" fill="#ffabc6" opacity="0.8"/>
+    <ellipse cx="12" cy="22" rx="5" ry="3" fill="#ffabc6" opacity="0.8"/>
+  </g>
+
+  <!-- Loose strawberries & daisies -->
+  <g transform="translate(60 236) rotate(-20)">
+    <path d="M0 -14 C10 -12 12 2 0 14 C-12 2 -10 -12 0 -14 Z" fill="#f45e80" stroke="#4d352e" stroke-width="3"/>
+    <path d="M-7 -12 L0 -7 L7 -12 Z" fill="#9bc56a" stroke="#4d352e" stroke-width="2"/>
+  </g>
+  <!-- Daisies -->
+  <g transform="translate(254 242)">
+    <circle cx="0" cy="-10" r="7" fill="#fff"/>
+    <circle cx="10" cy="-3" r="7" fill="#fff"/>
+    <circle cx="6" cy="9" r="7" fill="#fff"/>
+    <circle cx="-6" cy="9" r="7" fill="#fff"/>
+    <circle cx="-10" cy="-3" r="7" fill="#fff"/>
+    <circle cx="0" cy="0" r="6" fill="#ffd970"/>
+  </g>
+  <g transform="translate(248 92) scale(0.7)">
+    <circle cx="0" cy="-10" r="7" fill="#fff"/>
+    <circle cx="10" cy="-3" r="7" fill="#fff"/>
+    <circle cx="6" cy="9" r="7" fill="#fff"/>
+    <circle cx="-6" cy="9" r="7" fill="#fff"/>
+    <circle cx="-10" cy="-3" r="7" fill="#fff"/>
+    <circle cx="0" cy="0" r="6" fill="#ffd970"/>
+  </g>
+
+  <!-- Sparkles & mini hearts -->
+  <path d="M84 82 C74 74 73 64 79 62 C82 62 84 65 84 65 C84 65 86 62 89 62 C95 64 94 74 84 82 Z" fill="#ff9bc0"/>
+  <path d="M226 144 L230 134 L234 144 L244 148 L234 152 L230 162 L226 152 L216 148 Z" fill="#ffd670"/>
+  <circle cx="110" cy="56" r="4" fill="#c9d992"/>
+</svg>
